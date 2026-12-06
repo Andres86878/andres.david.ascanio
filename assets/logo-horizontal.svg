@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" fill="none" role="img" aria-label="Andrés David Ascanio — Orchestra Conductor">
+  <g transform="translate(6,6) scale(0.44)">
+    <rect x="28" y="28" width="164" height="164" stroke="#C9A489" stroke-width="1.6" stroke-opacity="0.75"/>
+    <path d="M97 56 H105.5 V164 H97 Z" fill="#C9A489"/>
+    <path d="M104 57.5 C139 57.5 153 79 153 110 C153 141 139 162.5 104 162.5" stroke="#C9A489" stroke-width="5.6"/>
+    <path d="M47 148 L75 72 L79.5 72 L106 148 H98.5 L77 86.5 L55.2 148 Z" fill="#F2F4F8"/>
+    <path d="M114 148 L140.5 72 L145 72 L173 148 H164.8 L143 86.5 L121.5 148 Z" fill="#F2F4F8"/>
+    <line x1="20" y1="200" x2="200" y2="20" stroke="#060A13" stroke-width="8.4" stroke-linecap="round"/>
+    <line x1="21" y1="199" x2="199" y2="21" stroke="#F2F4F8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="18" y1="202" x2="42" y2="178" stroke="#F2F4F8" stroke-width="4.8" stroke-linecap="round"/>
+  </g>
+  <line x1="118" y1="24" x2="118" y2="86" stroke="#C9A489" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="138" y="52" fill="#F2F4F8" font-family="'Cormorant Garamond', Georgia, serif" font-size="29" font-weight="400" letter-spacing="5.5">ANDRÉS DAVID ASCANIO</text>
+  <text x="139" y="77" fill="#C9A489" font-family="'Plus Jakarta Sans', -apple-system, sans-serif" font-size="9.5" font-weight="500" letter-spacing="5.5">ORCHESTRA CONDUCTOR</text>
+</svg>
